@@ -1,0 +1,34 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+annotations:
+  kubebuilder.io/generated-by: kubebuilder
+apiVersion: v2
+appVersion: 0.1.0
+description: Main Kubernetes operator for Zhield platform resources
+keywords:
+- - zhield
+- - kubernetes
+- - operator
+name: k8-operator
+type: application
+version: 0.1.0
+
+...
+files:
+  k8-operator-0.1.0.tgz: sha256:098c7ea4851c6ea696dfd4f13fa10c3748fb6c5099e946daeae2360f2200073e
+
+-----BEGIN PGP SIGNATURE-----
+
+wsE5BAEBCgBtBYJrJFmZCRAwD8G8nMSs/kUUAAAAAAAcACBzYWx0QG5vdGF0aW9u
+cy5vcGVucGdwanMub3Jn8UsIvp701TPqqLnrvUPyu51rH0f2CkvfHQteA6TsVNIW
+IQR9nhymuYEozvINEIUwD8G8nMSs/gAAmzQL/i3niokaYuXeL/E9uR4W+ibobA8o
+tRyLcwD6CcHVZQ7mfjpLyOlWr6Mp/KTXtZIxpBpjRwnRewT5iSaTkbKeMVuY7Umb
+B02EtCp1CXy+La9FBwdhZqJD0dBVhKKno3bQBdtSsfPUMjF0sLN/QVkhjG/xzRTP
+iwNcRX0ltqnPaTvv2T7IIwDZrN+S62rDdUzs71QcYiv2gSCcPCVld3nNYRSRF5Uq
+V3i6lZqfTaPue9IZpT1zEl1MWaUp7UYS4kXfNPyGpymQbtOUcyKLxYuRebC/jObv
+jbJ9qDhTGKLof+3pLu9/A1V5kzUw7xagZsygFCcgiOEynAWca9IJz3eBK/z8U9Dn
+jczgPedYBPSVW3/IH5c3YZSil1HpXH3Fy47w2NvzkASceXdkPChYLu3Wx5+ogxXn
+6rnnRgXZWdQ898qRb3Q/93l9b5Ds0+5/ivyAVQ4/wsu76gXxt6UcUoLIMlD/WhKk
+WLF/WaE9dgIkUqSeAzgAWA4SepYrtxUJuHbztQ==
+-----END PGP SIGNATURE-----
