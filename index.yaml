@@ -1,34 +1,11 @@
 apiVersion: v1
 entries:
-  cluster-autoscaler:
-  - apiVersion: v2
-    appVersion: 1.33.3
-    created: "2026-12-17T15:52:26.33593-06:00"
-    description: Scales Kubernetes worker nodes within autoscaling groups.
-    digest: d871af7bd3893430bfbbe2ee8419ec1be2ba0df7f2bbeefe5b8953c9cd48669e
-    home: https://github.com/kubernetes/autoscaler
-    icon: https://github.com/kubernetes/kubernetes/raw/master/logo/logo.png
-    keywords:
-    - kubernetes
-    - autoscaler
-    - cas
-    maintainers:
-    - email: ben@zhield.io
-      name: Ben Cessa
-      url: https://github.com/zhield-io/autoscaler-ccp
-    name: cluster-autoscaler
-    sources:
-    - https://github.com/kubernetes/autoscaler
-    type: application
-    urls:
-    - cluster-autoscaler-0.1.0.tgz
-    version: 0.1.0
   k8-operator:
   - annotations:
       kubebuilder.io/generated-by: kubebuilder
     apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-17T15:52:26.336571-06:00"
+    created: "2026-12-17T17:44:35.387825-06:00"
     description: Main Kubernetes operator for Zhield platform resources
     digest: 098c7ea4851c6ea696dfd4f13fa10c3748fb6c5099e946daeae2360f2200073e
     keywords:
@@ -45,7 +22,7 @@ entries:
       category: Monitoring
     apiVersion: v2
     appVersion: v0.11.4
-    created: "2026-12-17T15:52:26.338248-06:00"
+    created: "2026-12-17T17:44:35.388688-06:00"
     description: A Helm chart for Kepler - Kubernetes Efficient Power Level Exporter
     digest: 5a9fd5ca57857ce699e76a28c94a2300984176d8f128e67c3c5b0f074bb1451d
     home: https://github.com/sustainable-computing-io/kepler
@@ -69,7 +46,7 @@ entries:
       category: Monitoring
     apiVersion: v2
     appVersion: v0.11.3
-    created: "2026-12-17T15:52:26.337042-06:00"
+    created: "2026-12-17T17:44:35.388238-06:00"
     description: A Helm chart for Kepler - Kubernetes Efficient Power Level Exporter
     digest: 89c9111de8df90735080f0e6343619764dba116d97b45335b9c8df340e39d879
     home: https://github.com/sustainable-computing-io/kepler
@@ -92,7 +69,7 @@ entries:
   kueue:
   - apiVersion: v2
     appVersion: v0.20.7
-    created: "2026-12-17T15:52:26.345707-06:00"
+    created: "2026-12-17T17:44:35.396423-06:00"
     description: Kueue is a set of APIs and controllers for job queueing. It is a
       job-level manager that decides when a job should be admitted to start (as in
       pods can be created) and when it should stop (as in active pods should be deleted).
@@ -105,7 +82,7 @@ entries:
   sshpiper:
   - apiVersion: v2
     appVersion: v1.6.1
-    created: "2026-12-17T15:52:26.346214-06:00"
+    created: "2026-12-17T17:44:35.396907-06:00"
     description: The missing reverse proxy for ssh scp, username based SSH Reverse
       Proxy
     digest: d0967361812d34f14d8ad8675ce86e4c43fc1628609467dced27fb7b877a3a03
@@ -126,29 +103,4 @@ entries:
     urls:
     - sshpiper-0.6.0.tgz
     version: 0.6.0
-  zhield-ccp:
-  - apiVersion: v2
-    appVersion: 0.1.0
-    created: "2026-12-17T15:52:26.346878-06:00"
-    description: Zhield custom cloud provider
-    digest: 359b847b312d828fcab9da6f3251d7582ab8b6ebc41db1baca881ca1be5bf910
-    home: https://github.com/zhield-io/charts
-    icon: https://raw.githubusercontent.com/zhield-io/charts/main/helm/zhield-ccp/icon.png
-    keywords:
-    - kubernetes
-    - autoscaler
-    - cloud-provider
-    - provider
-    - ccp
-    maintainers:
-    - email: ben@zhield.io
-      name: Ben Cessa
-      url: https://github.com/zhield-io
-    name: zhield-ccp
-    sources:
-    - https://github.com/zhield-io/charts
-    type: application
-    urls:
-    - zhield-ccp-0.1.0.tgz
-    version: 0.1.0
-generated: "2026-12-17T15:52:26.335306-06:00"
+generated: "2026-12-17T17:44:35.387152-06:00"

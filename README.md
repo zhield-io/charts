@@ -6,6 +6,6 @@ can be verified using `key.pub`.
 To use this chart repository simply add it to Helm.
 
 ```shell
-helm repo add zhield-io https://zhiel-io.github.com/charts
+helm repo add zhield-io https://zhield-io.github.com/charts
 helm repo update
 ```
