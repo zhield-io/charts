@@ -26,6 +26,9 @@ spec:
     - jsonPath: .spec.image
       name: Image
       type: string
+    - jsonPath: .spec.operatingMode
+      name: Mode
+      type: string
     - jsonPath: .spec.runtimeClassName
       name: Runtime
       priority: 1
@@ -73,8 +76,19 @@ spec:
                 - alpine
                 - debian
                 - opensuse
+                - oracle
                 - rocky
                 - ubuntu
+                type: string
+              operatingMode:
+                default: Running
+                description: |-
+                  Operating mode of the sandbox. Running keeps the backing pod running;
+                  Suspended terminates it while retaining the Sandbox object and its volumes.
+                  Defaults to Running.
+                enum:
+                - Running
+                - Suspended
                 type: string
               publicKey:
                 description: Authorized key for SSH access. Base64 encoded.
