@@ -5,7 +5,7 @@ entries:
       kubebuilder.io/generated-by: kubebuilder
     apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-23T11:14:25.141414-06:00"
+    created: "2026-12-24T11:55:17.888871-06:00"
     description: Main Kubernetes operator for Zhield platform resources
     digest: 95496ba0880dceaf73754aa89abcd696c2779d802bf50dcf3261aab75188f62e
     keywords:
@@ -22,7 +22,7 @@ entries:
       category: Monitoring
     apiVersion: v2
     appVersion: v0.11.4
-    created: "2026-12-23T11:14:25.142366-06:00"
+    created: "2026-12-24T11:55:17.889502-06:00"
     description: A Helm chart for Kepler - Kubernetes Efficient Power Level Exporter
     digest: 5a9fd5ca57857ce699e76a28c94a2300984176d8f128e67c3c5b0f074bb1451d
     home: https://github.com/sustainable-computing-io/kepler
@@ -46,7 +46,7 @@ entries:
       category: Monitoring
     apiVersion: v2
     appVersion: v0.11.3
-    created: "2026-12-23T11:14:25.141879-06:00"
+    created: "2026-12-24T11:55:17.889164-06:00"
     description: A Helm chart for Kepler - Kubernetes Efficient Power Level Exporter
     digest: 89c9111de8df90735080f0e6343619764dba116d97b45335b9c8df340e39d879
     home: https://github.com/sustainable-computing-io/kepler
@@ -69,7 +69,7 @@ entries:
   kueue:
   - apiVersion: v2
     appVersion: v0.20.7
-    created: "2026-12-23T11:14:25.150265-06:00"
+    created: "2026-12-24T11:55:17.894735-06:00"
     description: Kueue is a set of APIs and controllers for job queueing. It is a
       job-level manager that decides when a job should be admitted to start (as in
       pods can be created) and when it should stop (as in active pods should be deleted).
@@ -79,10 +79,33 @@ entries:
     urls:
     - kueue-0.20.7.tgz
     version: 0.20.7
+  sandbox-router:
+  - apiVersion: v2
+    appVersion: 1.0.15
+    created: "2026-12-24T11:55:17.895146-06:00"
+    description: Reverse proxy that routes SDK and browser traffic to Agent Sandbox
+      sandboxes
+    digest: df45ce0fd5b2e3111627ab66b32d0906cd53334c4e357b7afde5387266242fa4
+    home: https://github.com/kubernetes-sigs/agent-sandbox
+    keywords:
+    - agent
+    - sandbox
+    - router
+    - kubernetes
+    maintainers:
+    - name: Kubernetes SIGs
+      url: https://github.com/kubernetes-sigs
+    name: sandbox-router
+    sources:
+    - https://github.com/kubernetes-sigs/agent-sandbox
+    type: application
+    urls:
+    - sandbox-router-0.1.2.tgz
+    version: 0.1.2
   sshpiper:
   - apiVersion: v2
     appVersion: v1.6.1
-    created: "2026-12-23T11:14:25.150777-06:00"
+    created: "2026-12-24T11:55:17.895452-06:00"
     description: The missing reverse proxy for ssh scp, username based SSH Reverse
       Proxy
     digest: d0967361812d34f14d8ad8675ce86e4c43fc1628609467dced27fb7b877a3a03
@@ -103,4 +126,4 @@ entries:
     urls:
     - sshpiper-0.6.0.tgz
     version: 0.6.0
-generated: "2026-12-23T11:14:25.140679-06:00"
+generated: "2026-12-24T11:55:17.888378-06:00"

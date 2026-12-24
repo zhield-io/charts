@@ -1,0 +1,39 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+apiVersion: v2
+appVersion: 1.0.15
+description: Reverse proxy that routes SDK and browser traffic to Agent Sandbox sandboxes
+home: https://github.com/kubernetes-sigs/agent-sandbox
+keywords:
+- - agent
+- - sandbox
+- - router
+- - kubernetes
+maintainers:
+- - name: Kubernetes SIGs
+  url: https://github.com/kubernetes-sigs
+name: sandbox-router
+sources:
+- - https://github.com/kubernetes-sigs/agent-sandbox
+type: application
+version: 0.1.2
+
+...
+files:
+  sandbox-router-0.1.2.tgz: sha256:df45ce0fd5b2e3111627ab66b32d0906cd53334c4e357b7afde5387266242fa4
+
+-----BEGIN PGP SIGNATURE-----
+
+wsE5BAEBCgBtBYJrLVyFCRAwD8G8nMSs/kUUAAAAAAAcACBzYWx0QG5vdGF0aW9u
+cy5vcGVucGdwanMub3JnKcJFX/MbxvtjfArqIqexRZIWS0RR9/AKFA21LXkPjL8W
+IQR9nhymuYEozvINEIUwD8G8nMSs/gAA4I8L/2hPFdBaGrxVYYWHDHMhHmVIY55o
+C1M1dGcp4VsKqyoKQHNbj+t6iT4BHyrmQ6DjjM9nMR2H/tvT7ui1L9OVVVeDYzWT
+FU6DXGZwsrbbqeW21jlq8LKtjA4C2oegOK8cjWQ6wTd918UdQYntYl8EErIwEXIR
+GzzFTKKRX9yXUtrbCw6AGwfq6mJvh2BbC29yBmDgWO1menNk2NLd9nBy13qNEROe
+uJcUZ5mmvbeHhaDAW8+GeLVLa9PreA3AyRRYZ0W+H4OFPdbRK2uCxhomJDt9ypHO
+xP2Qvc3iV9tAsV3zE4j71TVPu8gpETv6czFKkv+EZZYlat+f1QhK5G/5DpUyOML1
++bsuKnPakgVBvP8cqavoeLgQYN0n9Znq7ToWN/TKsiCuSlpDTYxtgD7q8sgCj49a
+zYwmqTergOdl4XZU2p6gdLGmZ+0z2rFlP+Xt1aEHU42CtyaTkZWEPWWFU27q0Zeq
+TRSEIIv9ovPWvDaVofSRB6/h5KOkuQd/7cAsSw==
+-----END PGP SIGNATURE-----
