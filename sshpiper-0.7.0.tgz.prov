@@ -1,0 +1,32 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+apiVersion: v2
+appVersion: 1.6.4
+description: Reverse proxy for SSH
+keywords:
+- - ssh
+- - scp
+- - reverse proxy
+name: sshpiper
+type: application
+version: 0.7.0
+
+...
+files:
+  sshpiper-0.7.0.tgz: sha256:28292099c6ff5c8ff3c18999fb58b5def3655c01891b6e6f6ba397286cc5cfdb
+
+-----BEGIN PGP SIGNATURE-----
+
+wsE5BAEBCgBtBYJrMrf6CRAwD8G8nMSs/kUUAAAAAAAcACBzYWx0QG5vdGF0aW9u
+cy5vcGVucGdwanMub3JnYVHOfthwnknb0AgPqnYABrxH6Zb8MykXFKysB2QGjrkW
+IQR9nhymuYEozvINEIUwD8G8nMSs/gAAJwYL/06z/d+6Bh1UwjtGCIG+Q8lz2+oR
+yLn579j5yhXDtwt7qKFZkqMASgpV3z75lDUge1g/GL90KZYYtrXObtH8XlOZ1AM+
+6p6zK6WRn3uwHZiyPjw/zYb/yX8oJnoXItm0BlzwXZNe5NFqrz7p04PymmpW7CM4
+QY9+KSFjwfejewlTpZ7EKlMi+/wXoT3YipM9whlzIKz4N4px+Pb09RjB2ZpAnydg
+CpDYdul6NF5P88UdwXG/p7LkcYb6Q/EUUhS1s0i4F/HaqMLMmHUiajrs3cBhtrpv
+b6Nf7IRSLoO0n8WuREkjJiA6VJhpMz3vPS3DI/SmwhnR0XXDi7VSDynsUpuyFT8B
+m86FBlQwpOhBxBCs19b9ui/sixfMuhr4/Hq8dGxItb8+9JJKVxfUhfUCXOpLJ7uZ
+qQ+0T9WX3VVl0+3kpv9O8YJV571DBpY+J6n+JH9bDInc4VdaSeTePhLtV+GqKU5s
+02/oUA6zHOTGyqK9A4Slq8TA5mX1mpEu9uN5Mw==
+-----END PGP SIGNATURE-----

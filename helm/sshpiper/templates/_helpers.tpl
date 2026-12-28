@@ -63,17 +63,12 @@ Create the name of the service account to use
 {{- end }}
 
 {{/*
-Image tag depends on required plugins
+Image tag; either `AppVersion` or `image.tag`
 We take full image if more than Kubernetes plugin is required.
 */}}
 {{- define "sshpiper.imageTag" -}}
-{{- if or .Values.sshpiper.failtoban.enabled .Values.sshpiper.metrics.enabled }}
-{{- $tag := printf "full-%s" .Chart.AppVersion }}
-{{- default $tag .Values.image.tag }}
-{{- else }}
 {{- $tag := printf "%s" .Chart.AppVersion }}
 {{- default $tag .Values.image.tag }}
-{{- end }}
 {{- end }}
 
 {{/*
