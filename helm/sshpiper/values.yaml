@@ -37,7 +37,7 @@ sshpiper:
       annotations: {}
 
 image:
-  repository: farmer1992/sshpiperd
+  repository: ghcr.io/zhield-io/sshpiperd
   pullPolicy: IfNotPresent
   # Overrides the image tag whose default is the chart appVersion.
   tag: ""

@@ -2,7 +2,7 @@
 Hash: SHA512
 
 apiVersion: v2
-appVersion: v1.6.1
+appVersion: 1.6.4
 description: The missing reverse proxy for ssh scp, username based SSH Reverse Proxy
 keywords:
 - - ssh
@@ -22,19 +22,19 @@ version: 0.6.0
 
 ...
 files:
-  sshpiper-0.6.0.tgz: sha256:d0967361812d34f14d8ad8675ce86e4c43fc1628609467dced27fb7b877a3a03
+  sshpiper-0.6.0.tgz: sha256:191e553e026f77b1b36cbb9a1398243e26af45c26fbcf6e651667e311b3cb39d
 
 -----BEGIN PGP SIGNATURE-----
 
-wsE5BAEBCgBtBYJrLVyFCRAwD8G8nMSs/kUUAAAAAAAcACBzYWx0QG5vdGF0aW9u
-cy5vcGVucGdwanMub3JnA+VVupv7Iu1Jb4rVWzoMb2v6iNhJdJbEXtDi6x5EcYoW
-IQR9nhymuYEozvINEIUwD8G8nMSs/gAAUPgL/2r1UYWYI3RjIwsCWiZcrrwg7Vlq
-DIoy+yoduOmrt7LIZ/V8HdKx2XoWLY99Q+hHfrqlpz4LKC0ILtG2ThIgTtT92ZYE
-yS+b+wKunBSvMzeIelaC36semdaHrp4E3MwmwxtJCu1GaEVug/syO/PtBynXkG2t
-dcmzZ/s10mRste4z8hwfo2BtlyJImR7l+pKlCXRlPDr16lO0C4QW18Gj0mKuLE3p
-Pe756zzVaEbYDl/jJ488oCQDG7ZdRPu5+xnqQ/E2NBVOYHG91NWH/YOdSpZSyoOi
-amzYebemfy3xWKIR3C8kBsoiZY5TbV0dkKvxCka1ds3JjT6Va8anxlKYd16cHDFH
-GQCYDtBDDwgnNzb2L1exiUy/FUInarNPu7oZWPHkB/vRnJTaByc4WH0hv9ca9Aqb
-frO4nSFfQelOSrMq4Qm7IJrnSBaucchJtnWv8vSoWkwPtChliOo9VjNibeyhtG3W
-eEAsFDpDzibdyykMWPMDiBIfqxridrF2AKUzBg==
+wsE5BAEBCgBtBYJrMbVBCRAwD8G8nMSs/kUUAAAAAAAcACBzYWx0QG5vdGF0aW9u
+cy5vcGVucGdwanMub3JnsjTrBYDQ3pztfTHHIObBLS8Uctac+65i0DpRZsbrYbAW
+IQR9nhymuYEozvINEIUwD8G8nMSs/gAAIIEL/ijLEKL0pdjXSP5K1b9F0tYGXrfv
+xZXLlwbFQj7o+oyDJDemNN9wclyem9H16mMQYMVn+joF9Okz0nHH/ilpgPxCG/IL
+RGWSrs+1vV1Gl9dPQOnk+SB6uLailSokIdqc/nwZE6xtMF3vCOhpHeRlFmsm+F17
+TwmbbHRNz6hu157cXy1xvOILfve/YxuHeVQMygqPeAPxwH6HywdytReAfsF/4k6k
+1w1LCj3dr4gfRNyq9ILjPswfkCdG/SS+Lx1oOpBywxQ+LsAwCjRYl7wj29+GpQeP
+G+/nKYKnS97lg2WRy0+SOujlSu16E+hddIcxDsSH8NMrdD4f+Hi/jgvjYf1chzNl
+f9wPDd5mm84qX0hzNFfyE/JvJhIQBgxycUkxEDiic6p3ueuFBvkSiu2m6VJKPpzN
+8znrcc8qEsRs6fGazlKQWo9GaGMEztNss9HcEilvwyp7KHBD7OgawS8amwaPG0Yq
+mf8Eio/QEdA/tTj/BjHja1F7I9Ry3R90wOZYxg==
 -----END PGP SIGNATURE-----
