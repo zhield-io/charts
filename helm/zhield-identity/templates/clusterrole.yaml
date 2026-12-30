@@ -1,0 +1,25 @@
+{{- if .Values.rbac.create -}}
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  name: {{ include "zhield-identity.fullname" . }}
+  labels:
+    {{- include "zhield-identity.labels" . | nindent 4 }}
+rules:
+  - apiGroups:
+      - ""
+    resources:
+      - pods
+    verbs:
+      - get
+      - list
+      - watch
+  - apiGroups:
+      - app.zhield.io
+    resources:
+      - sandboxes
+    verbs:
+      - get
+      - list
+      - watch
+{{- end }}

@@ -1,0 +1,32 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+apiVersion: v2
+appVersion: 0.1.0
+description: Sandbox identity ext_authz service
+keywords:
+- - zhield
+- - identity
+- - ext-authz
+name: zhield-identity
+type: application
+version: 0.1.0
+
+...
+files:
+  zhield-identity-0.1.0.tgz: sha256:19b80f6026b9917dab05d67bccc53db54a4b635277ec53686691ab67800d8aa7
+
+-----BEGIN PGP SIGNATURE-----
+
+wsE5BAEBCgBtBYJrNV+pCRAwD8G8nMSs/kUUAAAAAAAcACBzYWx0QG5vdGF0aW9u
+cy5vcGVucGdwanMub3JnYj4Os58OoG/67WsxXL0SRZ7sHL4Tl7vzjEQ5Wjzrly4W
+IQR9nhymuYEozvINEIUwD8G8nMSs/gAAcV8L/jUDNEeieL69T3iVkc1datbRCrTQ
+QZFNQMFzgvY3uHV1nqqu2xJqguuEf0SbI0yhk0sq+BwgyIw5CTa6piW9neu9CUXX
+HlblAsVv4oYZpu9Z2yhUNQgV8tAdGexlJIwUM1w7FKrBjzAMDfoH2nbZEeDyAemK
+GlbKn7JB3mM5CsrOgmJkhnwstFgYc2cltGLvk3CjrWUUCYpSq4iACWhYKqJiX1nK
+LsgnFmQ7dz1xNT73IRz6zwpQe1FI7htYxrZFA+IV86Y6I515TjLTCnx6dqyePz79
+jMcMim2cufoxf3jypjrZnmdlEK6GuhnBk/lwKb8P9KcCQhUmPYhgy0scBbJnXUYS
+qdxuBRpydQ6KWnx7ICECNMizxfHS6uSjaJIfTsZVbgdJ0G+iB8GKWSLvJg2nxf1X
+/CIKEf8CJARpeEaUdw9yb5smuTYu346v0BbB5NLJs0u05KuRVsRlW90JARP0pVag
+Sjumq1zcWsfSV5KoK6a45Jxy6myWg9N8B8lsIw==
+-----END PGP SIGNATURE-----

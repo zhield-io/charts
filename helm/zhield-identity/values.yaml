@@ -1,0 +1,122 @@
+# Default values for zhield-identity.
+
+## Number of replicas. The service keeps a Pod/Sandbox informer cache in each
+## replica and serves ext_authz from memory, so two replicas are recommended.
+replicaCount: 2
+
+image:
+  repository: ghcr.io/zhield-io/zhield-identity
+  ## Image tag. Defaults to Chart.appVersion when empty.
+  tag: ""
+  pullPolicy: IfNotPresent
+
+imagePullSecrets: []
+nameOverride: ""
+fullnameOverride: ""
+
+serviceAccount:
+  create: true
+  ## Name of the ServiceAccount to use. Defaults to the chart fullname.
+  name: ""
+  automount: true
+  annotations: {}
+  labels: {}
+
+## Create the ClusterRole and ClusterRoleBinding required to watch Pods and
+## app.zhield.io Sandboxes across all namespaces.
+rbac:
+  create: true
+
+## Service ports and matching identity process listeners.
+service:
+  type: ClusterIP
+  grpcPort: 9191
+  httpPort: 8080
+
+## Identity service flags.
+config:
+  issuer: https://identity.zhield.internal
+  tokenTTL: 60s
+  reloadInterval: 30s
+
+## Signing-key Secret mounted into the pod. The chart does not create this
+## Secret because it holds private ES256 key material. Create it separately
+## with a current.jwk entry (and optionally previous/verification *.jwk keys).
+signingKey:
+  secretName: zhield-identity-signing-key
+  keyDir: /etc/zhield-identity/keys
+  defaultMode: 0440
+
+## Restrict the ext_authz gRPC endpoint to egress Gateway pods in environment
+## namespaces. Port 8080 (health, readiness, JWKS, metrics) stays open.
+networkPolicy:
+  enabled: true
+  gatewayNamespaceSelector:
+    matchLabels:
+      app.kubernetes.io/managed-by: environment-reconciler
+  gatewayPodSelector:
+    matchLabels:
+      gateway.networking.k8s.io/gateway-name: egress-gateway
+
+podAnnotations: {}
+podLabels: {}
+
+## The image runs as UID/GID 65532 (distroless nonroot). The signing-key Secret
+## is mounted 0440; making the volume group 65532 lets that user read the keys
+## without weakening the file mode.
+podSecurityContext:
+  runAsNonRoot: true
+  fsGroup: 65532
+  fsGroupChangePolicy: OnRootMismatch
+  seccompProfile:
+    type: RuntimeDefault
+
+securityContext:
+  allowPrivilegeEscalation: false
+  readOnlyRootFilesystem: true
+  capabilities:
+    drop:
+      - ALL
+
+livenessProbe:
+  httpGet:
+    path: /healthz
+    port: http
+  initialDelaySeconds: 5
+  periodSeconds: 20
+  timeoutSeconds: 2
+
+readinessProbe:
+  httpGet:
+    path: /readyz
+    port: http
+  initialDelaySeconds: 3
+  periodSeconds: 10
+  timeoutSeconds: 2
+
+resources:
+  requests:
+    cpu: 20m
+    memory: 32Mi
+  limits:
+    cpu: 500m
+    memory: 128Mi
+
+strategy:
+  type: RollingUpdate
+  rollingUpdate:
+    maxUnavailable: 0
+    maxSurge: 1
+
+terminationGracePeriodSeconds: 15
+
+nodeSelector: {}
+tolerations: []
+affinity: {}
+
+## Helm test pod that checks /readyz through the Service.
+tests:
+  enabled: true
+  image:
+    repository: busybox
+    tag: "1.36"

@@ -1,0 +1,10 @@
+apiVersion: v2
+name: zhield-identity
+description: Sandbox identity ext_authz service
+type: application
+version: 0.1.0
+appVersion: "0.1.0"
+keywords:
+  - zhield
+  - identity
+  - ext-authz

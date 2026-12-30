@@ -1,0 +1,16 @@
+{{- if .Values.rbac.create -}}
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata:
+  name: {{ include "zhield-identity.fullname" . }}
+  labels:
+    {{- include "zhield-identity.labels" . | nindent 4 }}
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: ClusterRole
+  name: {{ include "zhield-identity.fullname" . }}
+subjects:
+  - kind: ServiceAccount
+    name: {{ include "zhield-identity.serviceAccountName" . }}
+    namespace: {{ .Release.Namespace }}
+{{- end }}
